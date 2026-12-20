@@ -18,7 +18,8 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 
 ZMK_EVENT_IMPL(zmk_scroll_inverted_changed);
 
-static bool g_scroll_inverted = false; // デフォルトは通常スクロール (反転なし)
+// static bool g_scroll_inverted = false; // デフォルトは通常スクロール (反転なし)
+static bool g_scroll_inverted = true;
 
 struct scroll_inverter_data {
     const struct device *dev;
