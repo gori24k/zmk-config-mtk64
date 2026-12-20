@@ -35,7 +35,8 @@
 
         snipe {
             layers = <1>;
-            input-processors = <&zip_xy_scaler 1 6>;
+            // input-processors = <&zip_xy_scaler 1 2>;
+            input-processors = <&zip_xy_scaler 1 10>;
             process-next;
         };
 
