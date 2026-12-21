@@ -93,7 +93,7 @@
         default_layer {
             display-name = "DEF";
             bindings = <
-&lt 4 ESCAPE  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp MINUS  &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp LBKT  &kp CAPS  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &kp APOS  &kp LSHFT  &kp Z  &kp X  &kp C  &lt 1 V  &kp B  &kp DELETE  &kp BACKSPACE  &kp N  &kp M  &lt 3 COMMA  &kp PERIOD  &lt 1 SLASH  &kp INTERNATIONAL_1  &kp LCTRL  &kp LGUI  &lt 1 SPACE  &lt 2 GRAVE  &lt 2 GRAVE  &lt 1 RETURN  &kp RIGHT_BRACKET  &kp NUHS  &ts_start  &ws_start  &lt 3 ENTER  &lt 3 SPACE  &trans  &trans  &mt (LEFT_ALT) LC(C)  &mt (LEFT_ALT) LC(V)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&lt 4 ESCAPE  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp MINUS  &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp LBKT  &kp CAPS  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &kp APOS  &kp LSHFT  &kp Z  &kp X  &kp C  &lt 1 V  &kp B  &kp DELETE  &kp BACKSPACE  &kp N  &kp M  &lt 3 COMMA  &kp PERIOD  &lt 1 SLASH  &kp INTERNATIONAL_1  &kp LCTRL  &kp LGUI  &lt 1 SPACE  &lt 2 GRAVE  &lt 2 GRAVE  &lt 1 RETURN  &kp RIGHT_BRACKET  &kp NUHS  &ts_start  &ws_start  &lt (3) LC(T)  &lt (3) LC(T)  &trans  &trans  &mt (LEFT_ALT) LC(C)  &mt (LEFT_ALT) LC(V)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings =
@@ -104,7 +104,7 @@
         layer_1 {
             display-name = "SNP";
             bindings = <
-&trans  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11  &trans  &trans  &kp PG_UP  &kp UP_ARROW  &kp PAGE_DOWN  &trans  &trans  &kp PG_UP  &kp UP_ARROW  &kp PG_DN  &trans  &kp F12  &trans  &kp HOME  &kp LEFT  &kp DOWN  &kp RIGHT_ARROW  &kp END  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp END  &aml_tog  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &cpi_inc  &trans  &trans  &trans  &kp PRINTSCREEN  &kp PRINTSCREEN  &trans  &studio_unlock  &cpi_dec  &trans  &kp C_MUTE  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11  &trans  &trans  &kp PG_UP  &kp UP_ARROW  &kp PAGE_DOWN  &trans  &trans  &kp PG_UP  &kp UP_ARROW  &kp PG_DN  &trans  &kp F12  &trans  &kp HOME  &kp LEFT  &kp DOWN  &kp RIGHT_ARROW  &kp END  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp END  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp PRINTSCREEN  &kp PRINTSCREEN  &trans  &trans  &trans  &trans  &kp C_MUTE  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings =
@@ -126,7 +126,7 @@
         layer_3 {
             display-name = "SCR";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LS(SLASH)  &kp LS(APOS)  &kp LS(MINUS)  &kp LS(NUMBER_9)  &kp LS(SEMI)  &kp INTERNATIONAL_1  &kp LS(NUMBER_4)  &kp APOS  &trans  &kp LS(NUMBER_5)  &trans  &trans  &kp LBKT  &kp LS(NUMBER_7)  &kp LS(NUMBER_2)  &kp SLASH  &kp LS(LBKT)  &kp LS(NUMBER_3)  &kp SEMI  &kp LS(INTERNATIONAL_1)  &kp LS(NUMBER_8)  &trans  &trans  &trans  &kp LS(EQUAL)  &kp LS(NUMBER_1)  &kp EQUAL  &kp LS(INTERNATIONAL_1)  &trans  &trans  &trans  &kp LS(NUMBER_6)  &kp MINUS  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LS(SLASH)  &kp LS(APOS)  &kp LS(MINUS)  &kp LS(NUMBER_9)  &kp LS(SEMI)  &kp INTERNATIONAL_1  &kp LS(NUMBER_4)  &kp APOS  &trans  &kp LS(NUMBER_5)  &trans  &trans  &kp LBKT  &kp LS(NUMBER_7)  &kp LS(NUMBER_2)  &kp SLASH  &kp LS(LBKT)  &kp LS(NUMBER_3)  &kp SEMI  &kp LS(INTERNATIONAL_1)  &kp LS(NUMBER_8)  &trans  &trans  &trans  &kp LS(EQUAL)  &kp LS(NUMBER_1)  &kp EQUAL  &kp LS(INTERNATIONAL_3)  &trans  &trans  &trans  &kp LS(NUMBER_6)  &kp MINUS  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings = <
