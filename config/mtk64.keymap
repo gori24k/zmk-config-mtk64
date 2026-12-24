@@ -14,6 +14,10 @@
     quick-tap-ms = <0>;
 };
 
+&lt {
+    flavor = "balanced";
+};
+
 &mkp_input_listener { input-processors = <&zip_aml 6 5000>; };
 
 / {
