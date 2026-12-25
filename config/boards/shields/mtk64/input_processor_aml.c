@@ -17,7 +17,8 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 
 ZMK_EVENT_IMPL(zmk_aml_state_changed);
 
-static bool g_aml_enabled = true; // デフォルトは有効
+// static bool g_aml_enabled = true; // デフォルトは有効
+static bool g_aml_enabled = false;
 
 struct aml_config {
     int16_t require_prior_idle_ms;
