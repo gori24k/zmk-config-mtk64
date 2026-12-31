@@ -107,12 +107,12 @@
 
         mb4 {
             bindings = <&mkp MB4>;
-            key-positions = <31 32>;
+            key-positions = <44 45>;
         };
 
         mb5 {
             bindings = <&mkp MB5>;
-            key-positions = <32 33>;
+            key-positions = <47 48>;
         };
 
         Ctrl+z {
