@@ -144,6 +144,16 @@
             bindings = <&kp LC(Y)>;
             key-positions = <18 19>;
         };
+
+        to_eisu_and_nav {
+            bindings = <&lt 1 LANGUAGE_2>;
+            key-positions = <28 27>;
+        };
+
+        to_kana {
+            bindings = <&kp LANGUAGE_1>;
+            key-positions = <31 32>;
+        };
     };
 
     keymap {
